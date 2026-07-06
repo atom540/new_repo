@@ -1,0 +1,18 @@
+{
+  "name": "containment-protocol",
+  "version": "2.0.0",
+  "description": "Containment Protocol — 6-player real-time hidden-role game (Human Ops vs Alien Cell)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "build:client": "cd client && npm install && npm run build"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
